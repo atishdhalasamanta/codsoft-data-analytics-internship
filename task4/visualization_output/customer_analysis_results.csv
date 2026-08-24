@@ -1,0 +1,101 @@
+CustomerID,Age,Location,Purchases,TotalSpend,AgeGroup,CustomerSegment
+1,22,Bhubaneswar,3,450,Young (Under 30),Low Value
+2,25,Cuttack,5,900,Young (Under 30),Low Value
+3,31,Puri,2,300,Middle Age (30-49),Low Value
+4,45,Bhubaneswar,8,1800,Middle Age (30-49),Medium Value
+5,52,Rourkela,10,2500,Senior (50+),High Value
+6,28,Bhubaneswar,4,650,Young (Under 30),Low Value
+7,36,Cuttack,6,1200,Middle Age (30-49),Medium Value
+8,41,Puri,7,1600,Middle Age (30-49),Medium Value
+9,29,Bhubaneswar,3,500,Young (Under 30),Low Value
+10,55,Rourkela,12,3200,Senior (50+),High Value
+11,22,Bhubaneswar,3,450,Young (Under 30),Low Value
+12,25,Cuttack,5,900,Young (Under 30),Low Value
+13,31,Puri,2,300,Middle Age (30-49),Low Value
+14,45,Bhubaneswar,8,1800,Middle Age (30-49),Medium Value
+15,52,Rourkela,10,2500,Senior (50+),High Value
+16,28,Bhubaneswar,4,650,Young (Under 30),Low Value
+17,36,Cuttack,6,1200,Middle Age (30-49),Medium Value
+18,41,Puri,7,1600,Middle Age (30-49),Medium Value
+19,29,Bhubaneswar,3,500,Young (Under 30),Low Value
+20,55,Rourkela,12,3200,Senior (50+),High Value
+21,22,Bhubaneswar,3,450,Young (Under 30),Low Value
+22,25,Cuttack,5,900,Young (Under 30),Low Value
+23,31,Puri,2,300,Middle Age (30-49),Low Value
+24,45,Bhubaneswar,8,1800,Middle Age (30-49),Medium Value
+25,52,Rourkela,10,2500,Senior (50+),High Value
+26,28,Bhubaneswar,4,650,Young (Under 30),Low Value
+27,36,Cuttack,6,1200,Middle Age (30-49),Medium Value
+28,41,Puri,7,1600,Middle Age (30-49),Medium Value
+29,29,Bhubaneswar,3,500,Young (Under 30),Low Value
+30,55,Rourkela,12,3200,Senior (50+),High Value
+31,22,Bhubaneswar,3,450,Young (Under 30),Low Value
+32,25,Cuttack,5,900,Young (Under 30),Low Value
+33,31,Puri,2,300,Middle Age (30-49),Low Value
+34,45,Bhubaneswar,8,1800,Middle Age (30-49),Medium Value
+35,52,Rourkela,10,2500,Senior (50+),High Value
+36,28,Bhubaneswar,4,650,Young (Under 30),Low Value
+37,36,Cuttack,6,1200,Middle Age (30-49),Medium Value
+38,41,Puri,7,1600,Middle Age (30-49),Medium Value
+39,29,Bhubaneswar,3,500,Young (Under 30),Low Value
+40,55,Rourkela,12,3200,Senior (50+),High Value
+41,22,Bhubaneswar,3,450,Young (Under 30),Low Value
+42,25,Cuttack,5,900,Young (Under 30),Low Value
+43,31,Puri,2,300,Middle Age (30-49),Low Value
+44,45,Bhubaneswar,8,1800,Middle Age (30-49),Medium Value
+45,52,Rourkela,10,2500,Senior (50+),High Value
+46,28,Bhubaneswar,4,650,Young (Under 30),Low Value
+47,36,Cuttack,6,1200,Middle Age (30-49),Medium Value
+48,41,Puri,7,1600,Middle Age (30-49),Medium Value
+49,29,Bhubaneswar,3,500,Young (Under 30),Low Value
+50,55,Rourkela,12,3200,Senior (50+),High Value
+51,22,Bhubaneswar,3,450,Young (Under 30),Low Value
+52,25,Cuttack,5,900,Young (Under 30),Low Value
+53,31,Puri,2,300,Middle Age (30-49),Low Value
+54,45,Bhubaneswar,8,1800,Middle Age (30-49),Medium Value
+55,52,Rourkela,10,2500,Senior (50+),High Value
+56,28,Bhubaneswar,4,650,Young (Under 30),Low Value
+57,36,Cuttack,6,1200,Middle Age (30-49),Medium Value
+58,41,Puri,7,1600,Middle Age (30-49),Medium Value
+59,29,Bhubaneswar,3,500,Young (Under 30),Low Value
+60,55,Rourkela,12,3200,Senior (50+),High Value
+61,22,Bhubaneswar,3,450,Young (Under 30),Low Value
+62,25,Cuttack,5,900,Young (Under 30),Low Value
+63,31,Puri,2,300,Middle Age (30-49),Low Value
+64,45,Bhubaneswar,8,1800,Middle Age (30-49),Medium Value
+65,52,Rourkela,10,2500,Senior (50+),High Value
+66,28,Bhubaneswar,4,650,Young (Under 30),Low Value
+67,36,Cuttack,6,1200,Middle Age (30-49),Medium Value
+68,41,Puri,7,1600,Middle Age (30-49),Medium Value
+69,29,Bhubaneswar,3,500,Young (Under 30),Low Value
+70,55,Rourkela,12,3200,Senior (50+),High Value
+71,22,Bhubaneswar,3,450,Young (Under 30),Low Value
+72,25,Cuttack,5,900,Young (Under 30),Low Value
+73,31,Puri,2,300,Middle Age (30-49),Low Value
+74,45,Bhubaneswar,8,1800,Middle Age (30-49),Medium Value
+75,52,Rourkela,10,2500,Senior (50+),High Value
+76,28,Bhubaneswar,4,650,Young (Under 30),Low Value
+77,36,Cuttack,6,1200,Middle Age (30-49),Medium Value
+78,41,Puri,7,1600,Middle Age (30-49),Medium Value
+79,29,Bhubaneswar,3,500,Young (Under 30),Low Value
+80,55,Rourkela,12,3200,Senior (50+),High Value
+81,22,Bhubaneswar,3,450,Young (Under 30),Low Value
+82,25,Cuttack,5,900,Young (Under 30),Low Value
+83,31,Puri,2,300,Middle Age (30-49),Low Value
+84,45,Bhubaneswar,8,1800,Middle Age (30-49),Medium Value
+85,52,Rourkela,10,2500,Senior (50+),High Value
+86,28,Bhubaneswar,4,650,Young (Under 30),Low Value
+87,36,Cuttack,6,1200,Middle Age (30-49),Medium Value
+88,41,Puri,7,1600,Middle Age (30-49),Medium Value
+89,29,Bhubaneswar,3,500,Young (Under 30),Low Value
+90,55,Rourkela,12,3200,Senior (50+),High Value
+91,22,Bhubaneswar,3,450,Young (Under 30),Low Value
+92,25,Cuttack,5,900,Young (Under 30),Low Value
+93,31,Puri,2,300,Middle Age (30-49),Low Value
+94,45,Bhubaneswar,8,1800,Middle Age (30-49),Medium Value
+95,52,Rourkela,10,2500,Senior (50+),High Value
+96,28,Bhubaneswar,4,650,Young (Under 30),Low Value
+97,36,Cuttack,6,1200,Middle Age (30-49),Medium Value
+98,41,Puri,7,1600,Middle Age (30-49),Medium Value
+99,29,Bhubaneswar,3,500,Young (Under 30),Low Value
+100,55,Rourkela,12,3200,Senior (50+),High Value

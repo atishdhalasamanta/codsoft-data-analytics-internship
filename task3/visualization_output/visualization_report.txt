@@ -1,0 +1,22 @@
+TASK 3 - DATA VISUALIZATION REPORT
+============================================================
+
+Total Records: 8
+Total Columns: 4
+
+VISUALIZATIONS CREATED
+------------------------------------------------------------
+1. Bar Chart - Average Salary by City
+2. Line Chart - Salary Trend Across Records
+3. Pie Chart - Employee Distribution by City
+4. Histogram - Age Distribution
+5. Scatter Plot - Age vs Salary
+
+KEY INSIGHTS
+------------------------------------------------------------
+Highest average salary city: Delhi
+Highest average salary: ₹30000.00
+Average age: 23.50
+Average salary: ₹28541.67
+Minimum salary: ₹25000.00
+Maximum salary: ₹35000.00

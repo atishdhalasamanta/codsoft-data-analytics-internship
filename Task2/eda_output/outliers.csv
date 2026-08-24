@@ -1,0 +1,2 @@
+Name,Age,City,Salary,outlier_column,outlier_value
+Sneha,24.0,Delhi,35000.0,Salary,35000.0
